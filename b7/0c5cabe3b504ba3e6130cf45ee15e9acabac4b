@@ -1,0 +1,21 @@
+Go/Fundamentals/channels/main.go
+  s_5a54ebda6935db::t_82b96333fe242d 9-18
+  s_5a54ebda6935db::t_297ec8b2506125 6-8
+  s_5a54ebda6935db::t_bf82c4c8e34878 19-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b70c5cabe3b504ba3e6130cf45ee15e9acabac4b",
+  "prompts": {},
+  "sessions": {
+    "s_5a54ebda6935db": {
+      "agent_id": {
+        "tool": "github-copilot",
+        "id": "8f9f9c18-a882-447f-bc7b-f7c4aa22ebee",
+        "model": "copilot/gpt-5.4"
+      },
+      "human_author": "Appasamudram Naga Mohith (amohith) <amohith@cisco.com>"
+    }
+  }
+}
