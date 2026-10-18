@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "lca-deepagents": {
+      "source": "langchain-ai/lca-tutors",
+      "sourceType": "github",
+      "skillPath": "lca-deepagents/SKILL.md",
+      "computedHash": "c646ebb5f58adccddb2441825669b45ecc59674e6a89dc78e4ef4f46d32a0492"
+    }
+  }
+}
