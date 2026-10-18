@@ -1,0 +1,27 @@
+fastapi_blog/templates/home.html
+  s_5840ce8fd18f25::t_e3f7c45c2a49f0 7
+  s_5840ce8fd18f25::t_fa8f9d220e0df5 4-6
+  s_5840ce8fd18f25::t_77f1f7939d8bf6 8-10
+  s_5840ce8fd18f25::t_4988aa70e5d6d8 1-3,11-25
+fastapi_blog/templates/layout.html
+  s_5840ce8fd18f25::t_5c1e445e186629 52-58
+  s_5840ce8fd18f25::t_7721f25f212c50 49-51
+  s_5840ce8fd18f25::t_311f5ca462a3db 59-61
+  s_5840ce8fd18f25::t_44224ebaa81962 1-48,62-175
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6a5eb4ab4a68b918e9c4cd84c73b38d64432442e",
+  "prompts": {},
+  "sessions": {
+    "s_5840ce8fd18f25": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "39780669-ff05-4879-8ae2-1aaf91dccac1",
+        "model": "unknown"
+      },
+      "human_author": "Appasamudram Naga Mohith (amohith) <amohith@cisco.com>"
+    }
+  }
+}
